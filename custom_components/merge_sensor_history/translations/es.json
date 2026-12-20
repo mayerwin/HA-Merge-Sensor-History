@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Merge Sensor History",
+        "description": "Esta integración añade un panel para importar datos históricos de sensores de una entidad a otra. Haz clic en Enviar para habilitarla."
+      }
+    },
+    "abort": {
+      "already_configured": "Merge Sensor History ya está configurado."
+    }
+  }
+}
