@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Merge Sensor History",
+        "description": "Integrazio honek aginte-panel bat gehitzen du sentsoreen datu historikoak entitate batetik bestera inportatzeko. Sakatu Bidali gaitzeko."
+      }
+    },
+    "abort": {
+      "already_configured": "Merge Sensor History dagoeneko konfiguratuta dago."
+    }
+  }
+}
